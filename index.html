@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "lucide-react": "https://esm.sh/lucide-react@0.460.0?external=react,react-dom",
+    "@tanstack/react-query": "https://esm.sh/@tanstack/react-query@5.90.16?external=react,react-dom",
+    "sonner": "https://esm.sh/sonner@2.0.7?external=react,react-dom",
+    "./components/Sidebar.tsx": "https://esm.sh/./components/Sidebar.tsx",
+    "./components/DashboardManager.tsx": "https://esm.sh/./components/DashboardManager.tsx",
+    "./components/ClientsPage.tsx": "https://esm.sh/./components/ClientsPage.tsx",
+    "./components/ProcessesPage.tsx": "https://esm.sh/./components/ProcessesPage.tsx",
+    "./components/ReferralsAdminPage.tsx": "https://esm.sh/./components/ReferralsAdminPage.tsx",
+    "./components/PartnersPage.tsx": "https://esm.sh/./components/PartnersPage.tsx",
+    "./components/ControllingPage.tsx": "https://esm.sh/./components/ControllingPage.tsx",
+    "./components/FinancePage.tsx": "https://esm.sh/./components/FinancePage.tsx",
+    "./components/DocumentsPage.tsx": "https://esm.sh/./components/DocumentsPage.tsx",
+    "./components/SettingsPage.tsx": "https://esm.sh/./components/SettingsPage.tsx",
+    "./components/UsersPage.tsx": "https://esm.sh/./components/UsersPage.tsx",
+    "./components/auth/LoginPortal.tsx": "https://esm.sh/./components/auth/LoginPortal.tsx",
+    "./components/PartnerPortal.tsx": "https://esm.sh/./components/PartnerPortal.tsx",
+    "./types.ts": "https://esm.sh/./types.ts",
+    "react/": "https://esm.sh/react@19.0.0/",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/": "https://esm.sh/react-dom@19.0.0/",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "date-fns": "https://esm.sh/date-fns@4.1.0",
+    "date-fns/": "https://esm.sh/date-fns@4.1.0/",
+    "clsx": "https://esm.sh/clsx@2.1.1",
+    "framer-motion": "https://esm.sh/framer-motion@12.24.0?external=react,react-dom",
+    "@google/genai": "https://esm.sh/@google/genai@1.34.0",
+    "recharts": "https://esm.sh/recharts@3.6.0?external=react,react-dom",
+    "jspdf": "https://esm.sh/jspdf@4.0.0",
+    "tailwind-merge": "https://esm.sh/tailwind-merge@3.4.0",
+    "react-hook-form": "https://esm.sh/react-hook-form@7.70.0?external=react,react-dom",
+    "html2canvas": "https://esm.sh/html2canvas@1.4.1",
+    "vite": "https://esm.sh/vite@^7.3.0",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}</script></head><body>
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegisFlow | Gestão Jurídica Inteligente</title>
+    <meta name="description" content="Plataforma de gestão jurídica avançada com IA">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/react-quill@2.0.0/dist/quill.snow.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0F172A;
+            --accent: #4F46E5;
+            --success: #059669;
+            --bg-app: #F8FAFC;
+            --text-main: #1E293B;
+            --sidebar-bg: #FFFFFF;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-app);
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+        /* Estilização de Cards Neo */
+        .neo-card {
+            background: #FFFFFF;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .neo-card:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+            transform: translateY(-2px);
+        }
+        /* Custom scrollbar para estética premium */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #CBD5E1; }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        .premium-gradient {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+        }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+
+
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+
+
+<script src="./script.js" type="module"></script></body></html>
